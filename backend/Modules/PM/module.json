@@ -1,0 +1,11 @@
+{
+    "name": "PM",
+    "alias": "pm",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\PM\\Providers\\PMServiceProvider"
+    ],
+    "files": []
+}
